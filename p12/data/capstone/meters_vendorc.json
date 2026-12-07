@@ -1,0 +1,36 @@
+{
+  "exported_by": "Works Department asset register (synthetic)",
+  "exported_at": "2027-03-01T08:00:00+01:00",
+  "meters": [
+    {
+      "meter_id": "SPT-G1",
+      "source": "grid",
+      "capacity_kw": 80,
+      "installed": "2027-02-20",
+      "location": {
+        "building": "Sports Centre",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "SPT-D1",
+      "source": "generator",
+      "capacity_kw": 60,
+      "installed": "2027-02-20",
+      "location": {
+        "building": "Sports Centre",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "MED-G1",
+      "source": "grid",
+      "capacity_kw": 50,
+      "installed": "2027-02-24",
+      "location": {
+        "building": "Medical Centre",
+        "zone": "Centre"
+      }
+    }
+  ]
+}

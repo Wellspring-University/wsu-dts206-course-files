@@ -1,0 +1,21 @@
+Copyright (c) 2026 A. S. Olayinka. All rights reserved.
+
+The author retains the copyright in the WSU-DTS 206 Practical Manual and in everything in this
+repository, including text, figures, data and code. No part of it may be reproduced, adapted,
+published or redistributed without the prior written permission of the author, except:
+
+  - Students registered for WSU-DTS 206 at Wellspring University may use the course files and
+    code for their own study and course work.
+  - Instructors teaching WSU-DTS 206 at Wellspring University may use and reproduce them for
+    that course.
+
+Permissions: solayinkaa@gmail.com
+
+Python is a trademark of the Python Software Foundation. pandas is a NumFOCUS-sponsored project.
+SQLite is in the public domain. All meter readings, meters, vendors and buildings in this
+repository are synthetic (generated with fixed seeds 206 and 2061).
+
+AI usage declaration: Claude (Anthropic) was used to assist with drafting code, tests, data
+generators and text. The author directs this work and is responsible for reviewing, testing and
+editing all AI-assisted content. Every starter and reference snapshot was run with Python 3.13 and
+pandas 3.1.2; they must be tried once on a laboratory PC before first use.

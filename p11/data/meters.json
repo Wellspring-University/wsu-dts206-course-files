@@ -1,0 +1,186 @@
+{
+  "exported_by": "Works Department asset register (synthetic)",
+  "exported_at": "2027-03-01T08:00:00+01:00",
+  "meters": [
+    {
+      "meter_id": "ENG-G1",
+      "source": "grid",
+      "capacity_kw": 60,
+      "installed": "2022-04-15",
+      "location": {
+        "building": "Engineering Block",
+        "zone": "North"
+      }
+    },
+    {
+      "meter_id": "SCI-G1",
+      "source": "grid",
+      "capacity_kw": 60,
+      "installed": "2024-03-15",
+      "location": {
+        "building": "Science Complex",
+        "zone": "North"
+      }
+    },
+    {
+      "meter_id": "LIB-G1",
+      "source": "grid",
+      "capacity_kw": 120,
+      "installed": "2024-08-15",
+      "location": {
+        "building": "Library",
+        "zone": "Central"
+      }
+    },
+    {
+      "meter_id": "ADM-G1",
+      "source": "grid",
+      "capacity_kw": 80,
+      "installed": "2024-02-15",
+      "location": {
+        "building": "Administration",
+        "zone": "Central"
+      }
+    },
+    {
+      "meter_id": "HOS-G1",
+      "source": "grid",
+      "capacity_kw": 80,
+      "installed": "2022-05-15",
+      "location": {
+        "building": "Hostel A",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "HSB-G1",
+      "source": "grid",
+      "capacity_kw": 80,
+      "installed": "2023-06-15",
+      "location": {
+        "building": "Hostel B",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "ICT-G1",
+      "source": "grid",
+      "capacity_kw": 80,
+      "installed": "2023-03-15",
+      "location": {
+        "building": "ICT Centre",
+        "zone": "Central"
+      }
+    },
+    {
+      "meter_id": "CAF-G1",
+      "source": "grid",
+      "capacity_kw": 80,
+      "installed": "2023-02-15",
+      "location": {
+        "building": "Cafeteria",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "ENG-D1",
+      "source": "generator",
+      "capacity_kw": 150,
+      "installed": "2022-09-15",
+      "location": {
+        "building": "Engineering Block",
+        "zone": "North"
+      }
+    },
+    {
+      "meter_id": "SCI-D1",
+      "source": "generator",
+      "capacity_kw": 150,
+      "installed": "2024-01-15",
+      "location": {
+        "building": "Science Complex",
+        "zone": "North"
+      }
+    },
+    {
+      "meter_id": "LIB-D1",
+      "source": "generator",
+      "capacity_kw": 200,
+      "installed": "2022-06-15",
+      "location": {
+        "building": "Library",
+        "zone": "Central"
+      }
+    },
+    {
+      "meter_id": "HOS-D1",
+      "source": "generator",
+      "capacity_kw": 100,
+      "installed": "2024-05-15",
+      "location": {
+        "building": "Hostel A",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "HSB-D1",
+      "source": "generator",
+      "capacity_kw": 200,
+      "installed": "2024-04-15",
+      "location": {
+        "building": "Hostel B",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "ICT-D1",
+      "source": "generator",
+      "capacity_kw": 200,
+      "installed": "2024-07-15",
+      "location": {
+        "building": "ICT Centre",
+        "zone": "Central"
+      }
+    },
+    {
+      "meter_id": "CAF-D1",
+      "source": "generator",
+      "capacity_kw": 100,
+      "installed": "2023-06-15",
+      "location": {
+        "building": "Cafeteria",
+        "zone": "South"
+      }
+    },
+    {
+      "meter_id": "ENG-S1",
+      "source": "solar",
+      "capacity_kw": 30,
+      "installed": "2024-07-15",
+      "location": {
+        "building": "Engineering Block",
+        "zone": "North"
+      }
+    },
+    {
+      "meter_id": "LIB-S1",
+      "source": "solar",
+      "capacity_kw": 50,
+      "installed": "2024-09-15",
+      "location": {
+        "building": "Library",
+        "zone": "Central"
+      }
+    },
+    {
+      "meter_id": "ICT-S1",
+      "source": "solar",
+      "capacity_kw": 30,
+      "installed": "2022-04-15",
+      "location": {
+        "building": "ICT Centre",
+        "zone": "Central"
+      }
+    }
+  ]
+}
