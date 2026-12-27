@@ -11,7 +11,7 @@ cleans and validates them, loads them into a SQLite warehouse and monitors and d
 Download them as a ZIP (green **Code** button, then **Download ZIP**) or, once you have Git installed:
 
 ```bash
-git clone <this repository's URL>
+git clone https://github.com/Wellspring-University/wsu-dts206-course-files dts206
 ```
 
 ## What is here
