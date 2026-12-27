@@ -14,4 +14,3 @@ Permissions: solayinkaa@gmail.com
 Python is a trademark of the Python Software Foundation. pandas is a NumFOCUS-sponsored project.
 SQLite is in the public domain. All meter readings, meters, vendors and buildings in this
 repository are synthetic (generated with fixed seeds 206 and 2061).
-
